@@ -3,9 +3,10 @@
   position: absolute;
   top: 0;
   left: 0;
-  z-index: 90;
-  background-color: #222222;
-  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 9999;
+  background-color: black;
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=85);
+  opacity: 0.85;
   display: none;
 }
 
@@ -14,7 +15,7 @@
   position: absolute;
   left: 0;
   width: 100%;
-  z-index: 100;
+  z-index: 10000;
   text-align: center;
   line-height: 0;
   font-family: "lucida grande", tahoma, verdana, arial, sans-serif;
@@ -31,52 +32,33 @@
 }
 
 /* line 30, ../sass/lightbox.sass */
-.outerContainer {
+.lb-outerContainer {
   position: relative;
   background-color: white;
   *zoom: 1;
   width: 250px;
   height: 250px;
   margin: 0 auto;
-  -moz-border-radius-topleft: 4px;
-  -webkit-border-top-left-radius: 4px;
-  -ms-border-top-left-radius: 4px;
-  -o-border-top-left-radius: 4px;
-  border-top-left-radius: 4px;
-  -moz-border-radius-topright: 4px;
-  -webkit-border-top-right-radius: 4px;
-  -ms-border-top-right-radius: 4px;
-  -o-border-top-right-radius: 4px;
-  border-top-right-radius: 4px;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  -ms-border-radius: 4px;
+  -o-border-radius: 4px;
+  border-radius: 4px;
 }
 /* line 38, ../../../../.rvm/gems/ruby-1.9.2-p290/gems/compass-0.12.1/frameworks/compass/stylesheets/compass/utilities/general/_clearfix.scss */
-.outerContainer:after {
+.lb-outerContainer:after {
   content: "";
   display: table;
   clear: both;
 }
 
 /* line 39, ../sass/lightbox.sass */
-.outerContainer.animating {
-  -moz-border-radius-bottomleft: 4px;
-  -webkit-border-bottom-left-radius: 4px;
-  -ms-border-bottom-left-radius: 4px;
-  -o-border-bottom-left-radius: 4px;
-  border-bottom-left-radius: 4px;
-  -moz-border-radius-bottomright: 4px;
-  -webkit-border-bottom-right-radius: 4px;
-  -ms-border-bottom-right-radius: 4px;
-  -o-border-bottom-right-radius: 4px;
-  border-bottom-right-radius: 4px;
-}
-
-/* line 42, ../sass/lightbox.sass */
-.container {
+.lb-container {
   padding: 10px;
 }
 
-/* line 45, ../sass/lightbox.sass */
-.loader {
+/* line 42, ../sass/lightbox.sass */
+.lb-loader {
   position: absolute;
   top: 40%;
   left: 0%;
@@ -86,8 +68,8 @@
   line-height: 0;
 }
 
-/* line 54, ../sass/lightbox.sass */
-.nav {
+/* line 51, ../sass/lightbox.sass */
+.lb-nav {
   position: absolute;
   top: 0;
   left: 0;
@@ -96,18 +78,18 @@
   z-index: 10;
 }
 
-/* line 62, ../sass/lightbox.sass */
-.container > .nav {
+/* line 59, ../sass/lightbox.sass */
+.lb-container > .nav {
   left: 0;
 }
 
-/* line 65, ../sass/lightbox.sass */
-.nav a {
+/* line 62, ../sass/lightbox.sass */
+.lb-nav a {
   outline: none;
 }
 
-/* line 68, ../sass/lightbox.sass */
-.prev, .next {
+/* line 65, ../sass/lightbox.sass */
+.lb-prev, .lb-next {
   width: 49%;
   height: 100%;
   background-image: url("data:image/gif;base64,AAAA");
@@ -115,32 +97,32 @@
   display: block;
 }
 
-/* line 75, ../sass/lightbox.sass */
-.prev {
+/* line 72, ../sass/lightbox.sass */
+.lb-prev {
   left: 0;
   float: left;
 }
 
-/* line 79, ../sass/lightbox.sass */
-.next {
+/* line 76, ../sass/lightbox.sass */
+.lb-next {
   right: 0;
   float: right;
 }
 
-/* line 84, ../sass/lightbox.sass */
-.prev:hover {
+/* line 81, ../sass/lightbox.sass */
+.lb-prev:hover {
   background: url(../images/prev.png) left 48% no-repeat;
 }
 
-/* line 88, ../sass/lightbox.sass */
-.next:hover {
+/* line 85, ../sass/lightbox.sass */
+.lb-next:hover {
   background: url(../images/next.png) right 48% no-repeat;
 }
 
-/* line 91, ../sass/lightbox.sass */
-.dataContainer {
-  background-color: white;
+/* line 88, ../sass/lightbox.sass */
+.lb-dataContainer {
   margin: 0 auto;
+  padding-top: 5px;
   *zoom: 1;
   width: 100%;
   -moz-border-radius-bottomleft: 4px;
@@ -155,45 +137,45 @@
   border-bottom-right-radius: 4px;
 }
 /* line 38, ../../../../.rvm/gems/ruby-1.9.2-p290/gems/compass-0.12.1/frameworks/compass/stylesheets/compass/utilities/general/_clearfix.scss */
-.dataContainer:after {
+.lb-dataContainer:after {
   content: "";
   display: table;
   clear: both;
 }
 
-/* line 98, ../sass/lightbox.sass */
-.data {
+/* line 95, ../sass/lightbox.sass */
+.lb-data {
   padding: 0 10px;
-  color: #666666;
+  color: #bbbbbb;
 }
-/* line 101, ../sass/lightbox.sass */
-.data .details {
+/* line 98, ../sass/lightbox.sass */
+.lb-data .lb-details {
   width: 85%;
   float: left;
   text-align: left;
   line-height: 1.1em;
 }
-/* line 106, ../sass/lightbox.sass */
-.data .caption {
+/* line 103, ../sass/lightbox.sass */
+.lb-data .lb-caption {
   font-size: 13px;
   font-weight: bold;
   line-height: 1em;
 }
-/* line 110, ../sass/lightbox.sass */
-.data .number {
+/* line 107, ../sass/lightbox.sass */
+.lb-data .lb-number {
   display: block;
   clear: left;
   padding-bottom: 1em;
   font-size: 11px;
 }
-/* line 115, ../sass/lightbox.sass */
-.data .close {
+/* line 112, ../sass/lightbox.sass */
+.lb-data .lb-close {
   width: 35px;
   float: right;
   padding-bottom: 0.7em;
   outline: none;
 }
-/* line 120, ../sass/lightbox.sass */
-.data .close:hover {
+/* line 117, ../sass/lightbox.sass */
+.lb-data .lb-close:hover {
   cursor: pointer;
 }
